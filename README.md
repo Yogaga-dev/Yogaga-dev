@@ -11,8 +11,18 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <img src="assets/journey-light.svg" width="860" alt="journey">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" width="860" alt="stack">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/exploring-dark.svg">
+  <img src="assets/exploring-light.svg" width="860" alt="exploring">
 </picture>
 
 <picture>
