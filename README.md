@@ -30,25 +30,21 @@
   <img src="assets/streak-light.svg" width="860" alt="streak">
 </picture>
 
-<a href="https://play.google.com/store/apps/details?id=com.yogaga.flousi"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-0-dark.svg">
-  <img src="assets/project-0-light.svg" width="860" alt="FlouSi — Expenses, budgets and financial goals">
-</picture></a>
+[![FlouSi — Expenses, budgets and financial goals](assets/project-0-dark.svg#gh-dark-mode-only)](https://play.google.com/store/apps/details?id=com.yogaga.flousi)
 
-<a href="https://play.google.com/store/apps/details?id=com.yogaga.fynex"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
-  <img src="assets/project-1-light.svg" width="860" alt="FYNEX — Workouts, nutrition and daily habits">
-</picture></a>
+[![FlouSi — Expenses, budgets and financial goals](assets/project-0-light.svg#gh-light-mode-only)](https://play.google.com/store/apps/details?id=com.yogaga.flousi)
 
-<a href="https://play.google.com/store/apps/details?id=com.yogaga.qrscanner"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
-  <img src="assets/project-2-light.svg" width="860" alt="QR Scanner — A simple Android scanning utility">
-</picture></a>
+[![FYNEX — Workouts, nutrition and daily habits](assets/project-1-dark.svg#gh-dark-mode-only)](https://play.google.com/store/apps/details?id=com.yogaga.fynex)
 
-<a href="https://yogaga-dev.github.io/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
-  <img src="assets/project-3-light.svg" width="860" alt="Web — My developer website">
-</picture></a>
+[![FYNEX — Workouts, nutrition and daily habits](assets/project-1-light.svg#gh-light-mode-only)](https://play.google.com/store/apps/details?id=com.yogaga.fynex)
+
+[![QR Scanner — A simple Android scanning utility](assets/project-2-dark.svg#gh-dark-mode-only)](https://play.google.com/store/apps/details?id=com.yogaga.qrscanner)
+
+[![QR Scanner — A simple Android scanning utility](assets/project-2-light.svg#gh-light-mode-only)](https://play.google.com/store/apps/details?id=com.yogaga.qrscanner)
+
+[![Web — My developer website](assets/project-3-dark.svg#gh-dark-mode-only)](https://yogaga-dev.github.io/)
+
+[![Web — My developer website](assets/project-3-light.svg#gh-light-mode-only)](https://yogaga-dev.github.io/)
 
 [GitHub](https://github.com/Yogaga-dev)
 
