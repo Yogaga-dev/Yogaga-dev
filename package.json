@@ -1,0 +1,1 @@
+{"name":"yogaga-profile-squares","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","update":"node scripts/build.mjs --live"},"engines":{"node":">=22"}}

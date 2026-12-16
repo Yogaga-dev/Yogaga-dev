@@ -1,0 +1,14 @@
+{
+  "username": "Yogaga-dev",
+  "name": "Youssef Gaga",
+  "tagline": "Building useful apps, one square at a time.",
+  "about": ["Independent app builder from Morocco", "Flutter and Dart · AI-assisted development", "Building FlouSi and FYNEX", "Learning by shipping real products"],
+  "stack": ["Flutter", "Dart", "Firebase", "Hive", "Git", "AI tools"],
+  "projects": [
+    {"name":"FlouSi", "description":"Expenses, budgets and financial goals", "url":"https://play.google.com/store/apps/details?id=com.yogaga.flousi"},
+    {"name":"FYNEX", "description":"Workouts, nutrition and daily habits", "url":"https://play.google.com/store/apps/details?id=com.yogaga.fynex"},
+    {"name":"QR Scanner", "description":"A simple Android scanning utility", "url":"https://play.google.com/store/apps/details?id=com.yogaga.qrscanner"},
+    {"name":"Web", "description":"My developer website", "url":"https://yogaga-dev.github.io/"}
+  ],
+  "links": [{"name":"GitHub", "url":"https://github.com/Yogaga-dev"}, {"name":"Email", "url":"mailto:flousi.support@gmail.com"}]
+}
